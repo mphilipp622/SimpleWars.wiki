@@ -62,4 +62,8 @@ Here's an example class:
         }
     }
 
+## Code Structure and Single Responsibility
+[Single Responsibility](https://en.wikipedia.org/wiki/Single_responsibility_principle) refers to a programming guideline. 
+
+It basically says that any class or function should be in charge of dealing with a single task. For instance, if you have a Sum() function. That function should have code that is only necessary for executing a summation.
 
