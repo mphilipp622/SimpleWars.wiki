@@ -28,7 +28,8 @@ int sumOfTwoNumbers = num1 + num2;
 In general, all the variables in your classes should be private. You should create separate functions or C# properties for getting and setting those variables. You only need Getters and Setters if you plan on other scripts needing to access the member variable in question.
 
 Here's an example class:
-class MyClass
+
+`class MyClass
 {
     private int num;
     private float pi;
@@ -58,6 +59,6 @@ class MyClass
         // No other script can change Pi. Only this class can change Pi. Other scripts can access the value of Pi, though.
         return pi;
     }
-}
+}`
 
 
