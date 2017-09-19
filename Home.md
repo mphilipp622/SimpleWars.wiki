@@ -29,36 +29,37 @@ In general, all the variables in your classes should be private. You should crea
 
 Here's an example class:
 
-`class MyClass
-{
-    private int num;
-    private float pi;
-
-    public int numProperty
+    class MyClass
     {
-    // c# property. Other scripts can call MyClass.numProperty and it will return num. 
-    // You can also set num in another script by saying MyClass.numProperty = 5;
-        get
+        private int num;
+        private float pi;
+
+        public int numProperty
         {
-            return num;
+            // c# property. Other scripts can call MyClass.numProperty and it will return num. 
+            // You can also set num in another script by saying MyClass.numProperty = 5;
+            get
+            {
+                return num;
+            }
+            set
+            {
+                num = value;
+            }
         }
-        set
+
+        void Start()
         {
-            num = value;
+            pi = 3.14;
+        }
+
+        public void GetPi()
+        {
+            // Other scripts can Get Pi but there is no Set for Pi. Assume we want Pi to be unchanging.
+            // No other script can change Pi. Only this class can change Pi. Other scripts can access the value of Pi, 
+    though.
+            return pi;
         }
     }
-
-    void Start()
-    {
-        pi = 3.14;
-    }
-
-    public void GetPi()
-    {
-        // Other scripts can Get Pi but there is no Set for Pi. Assume we want Pi to be unchanging.
-        // No other script can change Pi. Only this class can change Pi. Other scripts can access the value of Pi, though.
-        return pi;
-    }
-}`
 
 
