@@ -22,3 +22,7 @@ GridManager is a public static class that any script in the game can access. Uni
 
 ### Usage
     transform.position = GridManager.gridMan.tiles[5, 6].position; // sets this transform position to grid position (5, 6)
+
+## Tile Class
+Early version of Class Diagram for Tile class
+![](https://lh4.googleusercontent.com/P-u_1eG9O-y68ubmTcdOcMJcZuD7SydEoIiEIs8EitCWY8EOGzczVYuFChvE9fTGxoptI65CwgoRRNY=w1920-h950-rw)
