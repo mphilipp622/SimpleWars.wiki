@@ -1,4 +1,3 @@
-# Code Guidelines
 ## Variable and Function Naming
 Variable names should follow this kind of syntax
 _wordWordWord = val;_
