@@ -1,6 +1,9 @@
-Welcome to the TurnBasedStrategy wiki!
-
-Team 11: Mark Philipp, Joseph Sesate, Steven Che, Jose Garcia, Isaac Fielding
+Team 11 
+Mark Philipp
+Joseph Sesate
+Steven Che
+Jose Garcia
+Isaac Fielding
 
 # Project Description
 TurnBasedStrategy is a 2D game being developed in the Unity Game Engine using C#. The goal is to create a turn-based strategy game similar to the Game Boy Advanced game [Advanced Wars](https://www.youtube.com/watch?v=sMhkcNi-pXI).
