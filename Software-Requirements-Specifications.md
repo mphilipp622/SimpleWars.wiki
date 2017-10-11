@@ -75,13 +75,13 @@ This process loops until the win condition is met, which will be discussed in an
 RAT: in order to create a looping game state<br>
 DEP: Load Map<br>
 
-# 3.4 FR4<a name="fr4"></a>
+## 3.4 FR4<a name="fr4"></a>
 TITLE: Select Unit<br>
 DESC: User can click on units in their army. They can only click on units that can still move to an adjacent tile or who haven't attacked yet in the current turn.<br>
 RAT: in order to move units and attack enemies<br>
 DEP: Game Loop<br>
 
-# 3.5 FR5<a name="fr5"></a>
+## 3.5 FR5<a name="fr5"></a>
 TITLE: Building<br>
 DESC: User can place units onto buildings in order to capture them. Buildings will give the user more gold per turn.<br>
 RAT: In order to generate more gold.<br>
