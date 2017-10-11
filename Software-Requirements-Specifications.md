@@ -81,7 +81,7 @@ DESC: User can click on units in their army. They can only click on units that c
 RAT: in order to move units and attack enemies<br>
 DEP: Game Loop<br>
 
-## 3.5 FR5<a name="fr5"></a>
+# 3.5 FR5<a name="fr5"></a>
 TITLE: Building<br>
 DESC: User can place units onto buildings in order to capture them. Buildings will give the user more gold per turn.<br>
 RAT: In order to generate more gold.<br>
