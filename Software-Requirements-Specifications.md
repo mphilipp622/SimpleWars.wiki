@@ -129,53 +129,53 @@ DESC: User can select buildings in their possession and the user interface bar w
 RAT: In order to generate units from buildings<br>
 DEP:Game Loop<br>
 
-## 3.13 FR6<a name="fr6"></a>
+## 3.13 FR13<a name="fr13"></a>
 TITLE: Tile Click<br>
 DESC: Part of the User Interface allowing the user to start moving units. <br>
 RAT:The user is going to need to interact with the map.<br>
 DEP: User Input<br>
 
-## 3.14 FR6<a name="fr6"></a>
+## 3.14 FR14<a name="fr14"></a>
+TITLE: Attack Sequence<br>
+DESC: A set of calculations that determine the battle outcome.  <br>
+RAT: This is done so the user can destroy enemy units<br>
+DEP: Tile Click<br>
+
+## 3.15 FR15<a name="fr15"></a>
+TITLE: Move Sequence<br>
+DESC: The user will click the open tiles and the unit will move to after a tile check is completed and the new tile is open the unit can take the new position. <br>
+RAT: The user will be able to move his units around the map.<br>
+DEP:Unit Select / Tile Click <br>
+
+## 3.16 FR16<a name="fr16"></a>
 TITLE: Unit Generation<br>
 DESC: User can select buildings in their possession and the user interface bar will display constructible units. The user can only do this if there are no units occupying the building tile. The user interface bar will gray out any units that are not affordable. User currency will be decremented after creating the unit. The newly generated unit will not be able to move on the current turn. <br>
 RAT: In order to generate units from buildings<br>
 DEP:Game Loop<br>
 
-## 3.15 FR6<a name="fr6"></a>
+## 3.17 FR17<a name="fr17"></a>
+TITLE: Blocked Sequence<br>
+DESC: This will prevent the user from moving onto an unmovable tile or onto friendly units already occupied space. <br>
+RAT: This will prevent units from moving onto friendly units because unit stacking is not a part of this game.<br>
+DEP: Unit Select / Tile Click<br>
+
+## 3.18 FR18<a name="fr18"></a>
+TITLE: Unit Build Menu<br>
+DESC: A menu that is interactive that allows for the user to access units for him to build <br>
+RAT: This will allow units to add units to the map<br>
+DEP: Purchasable units.<br>
+
+## 3.19 FR19<a name="fr19"></a>
 TITLE: Unit Generation<br>
 DESC: User can select buildings in their possession and the user interface bar will display constructible units. The user can only do this if there are no units occupying the building tile. The user interface bar will gray out any units that are not affordable. User currency will be decremented after creating the unit. The newly generated unit will not be able to move on the current turn. <br>
 RAT: In order to generate units from buildings<br>
 DEP:Game Loop<br>
 
-## 3.16 FR6<a name="fr6"></a>
-TITLE: Unit Generation<br>
-DESC: User can select buildings in their possession and the user interface bar will display constructible units. The user can only do this if there are no units occupying the building tile. The user interface bar will gray out any units that are not affordable. User currency will be decremented after creating the unit. The newly generated unit will not be able to move on the current turn. <br>
-RAT: In order to generate units from buildings<br>
-DEP:Game Loop<br>
-
-## 3.17 FR6<a name="fr6"></a>
-TITLE: Unit Generation<br>
-DESC: User can select buildings in their possession and the user interface bar will display constructible units. The user can only do this if there are no units occupying the building tile. The user interface bar will gray out any units that are not affordable. User currency will be decremented after creating the unit. The newly generated unit will not be able to move on the current turn. <br>
-RAT: In order to generate units from buildings<br>
-DEP:Game Loop<br>
-
-## 3.18 FR6<a name="fr6"></a>
-TITLE: Unit Generation<br>
-DESC: User can select buildings in their possession and the user interface bar will display constructible units. The user can only do this if there are no units occupying the building tile. The user interface bar will gray out any units that are not affordable. User currency will be decremented after creating the unit. The newly generated unit will not be able to move on the current turn. <br>
-RAT: In order to generate units from buildings<br>
-DEP:Game Loop<br>
-
-## 3.19 FR6<a name="fr6"></a>
-TITLE: Unit Generation<br>
-DESC: User can select buildings in their possession and the user interface bar will display constructible units. The user can only do this if there are no units occupying the building tile. The user interface bar will gray out any units that are not affordable. User currency will be decremented after creating the unit. The newly generated unit will not be able to move on the current turn. <br>
-RAT: In order to generate units from buildings<br>
-DEP:Game Loop<br>
-
-## 3.20 FR6<a name="fr6"></a>
-TITLE: Unit Generation<br>
-DESC: User can select buildings in their possession and the user interface bar will display constructible units. The user can only do this if there are no units occupying the building tile. The user interface bar will gray out any units that are not affordable. User currency will be decremented after creating the unit. The newly generated unit will not be able to move on the current turn. <br>
-RAT: In order to generate units from buildings<br>
-DEP:Game Loop<br>
+## 3.20 FR20<a name="fr20"></a>
+TITLE: Purchasable units<br>
+DESC: A function that runs determining whether or not units in the users list can be purchased and placed on the board. <br>
+RAT: This will allow for the unit menu to be updated and display units that can be used and not cause confusion.<br>
+DEP: Economy update<br>
 
 
 Will add more functional requirements shortly - Mark
