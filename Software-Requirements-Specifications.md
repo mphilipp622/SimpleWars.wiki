@@ -148,72 +148,60 @@ RAT: The user will be able to move his units around the map.<br>
 DEP:Unit Select / Tile Click <br>
 
 ## 3.16 FR16<a name="fr16"></a>
-TITLE: Unit Generation<br>
-DESC: User can select buildings in their possession and the user interface bar will display constructible units. The user can only do this if there are no units occupying the building tile. The user interface bar will gray out any units that are not affordable. User currency will be decremented after creating the unit. The newly generated unit will not be able to move on the current turn. <br>
-RAT: In order to generate units from buildings<br>
-DEP:Game Loop<br>
-
-## 3.17 FR17<a name="fr17"></a>
 TITLE: Blocked Sequence<br>
 DESC: This will prevent the user from moving onto an unmovable tile or onto friendly units already occupied space. <br>
 RAT: This will prevent units from moving onto friendly units because unit stacking is not a part of this game.<br>
 DEP: Unit Select / Tile Click<br>
 
-## 3.18 FR18<a name="fr18"></a>
+## 3.17 FR17<a name="fr17"></a>
 TITLE: Unit Build Menu<br>
 DESC: A menu that is interactive that allows for the user to access units for him to build <br>
 RAT: This will allow units to add units to the map<br>
 DEP: Purchasable units.<br>
 
-## 3.19 FR19<a name="fr19"></a>
-TITLE: Unit Generation<br>
-DESC: User can select buildings in their possession and the user interface bar will display constructible units. The user can only do this if there are no units occupying the building tile. The user interface bar will gray out any units that are not affordable. User currency will be decremented after creating the unit. The newly generated unit will not be able to move on the current turn. <br>
-RAT: In order to generate units from buildings<br>
-DEP:Game Loop<br>
-
-## 3.20 FR20<a name="fr20"></a>
+## 3.18 FR18<a name="fr18"></a>
 TITLE: Purchasable units<br>
 DESC: A function that runs determining whether or not units in the users list can be purchased and placed on the board. <br>
 RAT: This will allow for the unit menu to be updated and display units that can be used and not cause confusion.<br>
 DEP: Economy update<br>
 
-## 3.21 FR21<a name="fr21"></a>
+## 3.19 FR19<a name="fr19"></a>
 TITLE: Select Spawn Tiles<br>
 DESC: Once a unit is selected the tiles on the map will become a different color displaying which tiles are available for spawning depending on the nearby buildings. <br>
 RAT: This will make it easy for the user to determine where to place units<br>
 DEP: Unit Build Unit<br>
 
-## 3.22 FR22<a name="fr22"></a>
+## 3.20 FR20<a name="fr20"></a>
 TITLE: Spawn Unit<br>
 DESC: Once the tile is clicked the unit will appear on the selected tile.  <br>
 RAT: This allows for the user to have more units on the battlefield. <br>
 DEP: Select Spawn Tiles. <br>
 
-## 3.23 FR23<a name="fr23"></a>
+## 3.21 FR21<a name="fr21"></a>
 TITLE:Check Turn Counter <br>
 DESC: The turn counter will constantly track and display which turn the users are on and allow for a Time Victory to be achieved <br>
 RAT: This is to let the players know which turn they are on and allow for a time victory to take place. <br>
 DEP: End Turn. <br>
 
-## 3.24 FR24<a name="fr24"></a>
+## 3.22 FR22<a name="fr22"></a>
 TITLE: Check Domination Victory<br>
 DESC:This will check to see if the enemy HQ has been destroyed <br>
 RAT: This is a victory condition that will cause the game to end.<br>
 DEP: End Turn<br>
 
-## 3.25 FR25<a name="fr25"></a>
+## 3.23 FR23<a name="fr23"></a>
 TITLE: Win Sequence<br>
 DESC:The menu that will display the winner. <br>
 RAT: This will allow a clear winner to be shown and let the end of the game to be completed<br>
 DEP: Economy update<br>
 
-## 3.26 FR26<a name="fr26"></a>
+## 3.24 FR24<a name="fr24"></a>
 TITLE: Return to Main Menu<br>
 DESC: A button that will take users from the win menu to the main menu and allow the process to begin again.  <br>
 RAT: This will prevent the game from dropping into an unending state <br>
 DEP: Win Sequence<br>
 
-## 3.27 FR27<a name="fr27"></a>
+## 3.25 FR25<a name="fr25"></a>
 TITLE: End Turn <br>
 DESC: A button that triggers the end of a players turn and allows the next player to become in control, this will also be the trigger for many other functions within the game. <br>
 RAT: This is the flag that will be set that allows the game to continue moving<br>
