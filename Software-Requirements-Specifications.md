@@ -177,5 +177,44 @@ DESC: A function that runs determining whether or not units in the users list ca
 RAT: This will allow for the unit menu to be updated and display units that can be used and not cause confusion.<br>
 DEP: Economy update<br>
 
+## 3.21 FR21<a name="fr21"></a>
+TITLE: Select Spawn Tiles<br>
+DESC: Once a unit is selected the tiles on the map will become a different color displaying which tiles are available for spawning depending on the nearby buildings. <br>
+RAT: This will make it easy for the user to determine where to place units<br>
+DEP: Unit Build Unit<br>
 
-Will add more functional requirements shortly - Mark
+## 3.22 FR22<a name="fr22"></a>
+TITLE: Spawn Unit<br>
+DESC: Once the tile is clicked the unit will appear on the selected tile.  <br>
+RAT: This allows for the user to have more units on the battlefield. <br>
+DEP: Select Spawn Tiles. <br>
+
+## 3.23 FR23<a name="fr23"></a>
+TITLE:Check Turn Counter <br>
+DESC: The turn counter will constantly track and display which turn the users are on and allow for a Time Victory to be achieved <br>
+RAT: This is to let the players know which turn they are on and allow for a time victory to take place. <br>
+DEP: End Turn. <br>
+
+## 3.24 FR24<a name="fr24"></a>
+TITLE: Check Domination Victory<br>
+DESC:This will check to see if the enemy HQ has been destroyed <br>
+RAT: This is a victory condition that will cause the game to end.<br>
+DEP: End Turn<br>
+
+## 3.25 FR25<a name="fr25"></a>
+TITLE: Win Sequence<br>
+DESC:The menu that will display the winner. <br>
+RAT: This will allow a clear winner to be shown and let the end of the game to be completed<br>
+DEP: Economy update<br>
+
+## 3.26 FR26<a name="fr26"></a>
+TITLE: Return to Main Menu<br>
+DESC: A button that will take users from the win menu to the main menu and allow the process to begin again.  <br>
+RAT: This will prevent the game from dropping into an unending state <br>
+DEP: Win Sequence<br>
+
+## 3.27 FR27<a name="fr27"></a>
+TITLE: End Turn <br>
+DESC: A button that triggers the end of a players turn and allows the next player to become in control, this will also be the trigger for many other functions within the game. <br>
+RAT: This is the flag that will be set that allows the game to continue moving<br>
+DEP: User Input<br>
