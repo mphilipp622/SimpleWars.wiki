@@ -90,7 +90,7 @@ DEP: Player<br>
 ## 3.6 FR5<a name="fr6"></a>
 TITLE: Unit Generation<br>
 DESC: User can select buildings in their possession and the user interface bar will display constructible units. The user can only do this if there are no units occupying the building tile. The user interface bar will gray out any units that are not affordable. User currency will be decremented after creating the unit. The newly generated unit will not be able to move on the current turn. <br>
-RAT: In order to generate units from buildings 
+RAT: In order to generate units from buildings<br>
 DEP:Game Loop<br>
 
 Will add more functional requirements shortly - Mark
