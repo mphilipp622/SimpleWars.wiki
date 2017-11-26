@@ -1,14 +1,9 @@
 Team 11 
-
-Mark Philipp
-
-Joseph Sesate
-
-Steven Che
-
-Jose Garcia
-
-Isaac Fielding
+* Mark Philipp
+* Joseph Sesate
+* Steven Che
+* Jose Garcia
+* Isaac Fielding
 
 # Table of Contents
 1. [Introduction](#introduction)
@@ -24,6 +19,21 @@ Isaac Fielding
 3. [Functional Requirements](#functionalrequirements)
 
 4. [Tools and Libraries](#toolsandlibraries)
+
+   4.1 [Unity](#unity)
+
+   4.2 [Visual Studios](#visualstudios)
+
+   4.3 [Clip Studio Paint](#clipstudiopaint)
+
+   4.4 [Github](#github)
+
+   4.5 [Draw.io](#drawio)
+
+   4.6 [Google Drive](#googledrive)
+
+   4.7 [Audacity](#audacity)
+
 
 # 1. Introduction <a name="introduction"></a>
 TurnBasedStrategy is a 2D game being developed in the Unity Game Engine using C#. The goal is to create a turn-based strategy game similar to the Game Boy Advanced game [Advanced Wars](https://www.youtube.com/watch?v=sMhkcNi-pXI).
