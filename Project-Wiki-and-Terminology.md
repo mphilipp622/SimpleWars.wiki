@@ -159,8 +159,8 @@ RAT: This is to keep track of economy bonuses and domination victory counters<br
 DEP:Attack Sequence<br>
 
 ## 3.11 FR11<a name="fr11"></a>
-TITLE:User Input<br>
-DESC:Tracks what the user is doing and allows them to work within the User interface. <br>
+TITLE: User Input<br>
+DESC: Tracks what the user is doing and allows them to work within the User interface. <br>
 RAT: The user needs to be able to interact with the game.<br>
 DEP:None<br>
 
@@ -213,7 +213,7 @@ RAT: This allows for the user to have more units on the battlefield. <br>
 DEP: Select Spawn Tiles. <br>
 
 ## 3.21 FR21<a name="fr21"></a>
-TITLE:Check Turn Counter <br>
+TITLE: Check Turn Counter <br>
 DESC: The turn counter will constantly track and display which turn the users are on and allow for a Time Victory to be achieved <br>
 RAT: This is to let the players know which turn they are on and allow for a time victory to take place. <br>
 DEP: End Turn. <br>
