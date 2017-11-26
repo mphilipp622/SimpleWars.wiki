@@ -52,7 +52,7 @@ The game will allow two players to play against each other. Each player starts w
 
 * **Jet**: A specific type of unit
 
-* **Buildings**: A game object in the environment that interacts with units, 
+* **Building**: A game object in the environment that interacts with units, 
 
 * **Money**: In-game currency used to purchase units
 
@@ -155,12 +155,6 @@ DESC:Tracks what the user is doing and allows them to work within the User inter
 RAT: The user needs to be able to interact with the game.<br>
 DEP:None<br>
 
-## 3.12 FR12<a name="fr12"></a>
-TITLE: Unit Generation<br>
-DESC: User can select buildings in their possession and the user interface bar will display constructible units. The user can only do this if there are no units occupying the building tile. The user interface bar will gray out any units that are not affordable. User currency will be decremented after creating the unit. The newly generated unit will not be able to move on the current turn. <br>
-RAT: In order to generate units from buildings<br>
-DEP:Game Loop<br>
-
 ## 3.13 FR13<a name="fr13"></a>
 TITLE: Tile Click<br>
 DESC: Part of the User Interface allowing the user to start moving units. <br>
@@ -240,10 +234,22 @@ RAT: This is the flag that will be set that allows the game to continue moving<b
 DEP: User Input<br>
 
 # 4. Tools and Libraries<a name="toolsandlibraries"></a>
-* Unity Engine and Library
-* Visual Studios and Visual Studios Code
-* Clip Studio Paint
-* Github
-* Draw.io
-* Google Drive
-* Audacity
+### Unity <a name="unity"></a>
+Unity is a game development platform widely used in game development for 2D, 3D, VR, and AR games and applications. Programming languages include Javascript and C#
+
+### Visual Studios <a name="visualstudios"></a>
+Visual Studios is a Integrated Development Environment used for writing, running, and debugging code. It also offers plugins that interact with Unity and its respective libraries. It is used for writing our scripts in C#.
+
+### Clip Studio Paint <a name="clipstudiopaint"></a>
+Clip Studio Paint is a digital art application used by digital artists. It provides features that include asset building, illustration layers, and animation timelines. It is used to create and animate our sprites for our game objects.
+
+### Github <a name="github"></a>
+A collaboration platform used to share and update code as well as maintaining project objectives.
+
+### Draw.io <a name="drawio"></a>
+A diagram platform used to help create our UML charts.
+
+### Google Drive <a name="googledrive"></a>
+A collaboration platform by Google used to share game development ideas.
+
+### Audacity <a name="audacity"></a>
