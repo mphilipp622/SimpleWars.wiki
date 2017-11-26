@@ -10,7 +10,6 @@ Team 11
     
     1.1 [Definitions](#definitions)
     
-    1.2 [Purpose](#purpose)
 
 2. [Description](#description)
 
@@ -20,7 +19,7 @@ Team 11
 
    4.1 [Unity](#unity)
 
-   4.2 [Visual Studios](#visualstudios)
+   4.2 [Visual Studio](#visualstudio)
 
    4.3 [Clip Studio Paint](#clipstudiopaint)
 
@@ -160,7 +159,7 @@ RAT: This is to keep track of economy bonuses and domination victory counters<br
 DEP:Attack Sequence<br>
 
 ## 3.11 FR11<a name="fr11"></a>
-TITLE: : User Input<br>
+TITLE:User Input<br>
 DESC:Tracks what the user is doing and allows them to work within the User interface. <br>
 RAT: The user needs to be able to interact with the game.<br>
 DEP:None<br>
@@ -247,8 +246,8 @@ DEP: User Input<br>
 ### Unity <a name="unity"></a>
 Unity is a game development platform widely used in game development for 2D, 3D, VR, and AR games and applications. Programming languages include Javascript and C#
 
-### Visual Studios <a name="visualstudios"></a>
-Visual Studios is a Integrated Development Environment used for writing, running, and debugging code. It also offers plugins that interact with Unity and its respective libraries. It is used for writing our scripts in C#.
+### Visual Studio <a name="visualstudio"></a>
+Visual Studio is a Integrated Development Environment used for writing, running, and debugging code. It also offers plugins that interact with Unity and its respective libraries. It is used for writing our scripts in C#.
 
 ### Clip Studio Paint <a name="clipstudiopaint"></a>
 Clip Studio Paint is a digital art application used by digital artists. It provides features that include asset building, illustration layers, and animation timelines. It is used to create and animate our sprites for our game objects.
