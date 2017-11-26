@@ -21,6 +21,8 @@ Isaac Fielding
 
 3. [Functional Requirements](#functionalrequirements)
 
+4. [Tools and Libraries](#toolsandlibraries)
+
 # 1. Introduction <a name="introduction"></a>
 TurnBasedStrategy is a 2D game being developed in the Unity Game Engine using C#. The goal is to create a turn-based strategy game similar to the Game Boy Advanced game [Advanced Wars](https://www.youtube.com/watch?v=sMhkcNi-pXI).
 
@@ -208,3 +210,10 @@ RAT: This is the flag that will be set that allows the game to continue moving<b
 DEP: User Input<br>
 
 # 4. Tools and Libraries<a name="toolsandlibraries"></a>
+* Unity Engine and Library
+* Visual Studios and Visual Studios Code
+* Clip Studio Paint
+* Github
+* Draw.io
+* Google Drive
+* Audacity
