@@ -12,9 +12,7 @@ Team 11
     
     1.2 [Purpose](#purpose)
 
-2. [System Description](#systemdescription)
-
-    2.1 [Product Perspective](#productperspective)
+2. [Description](#description)
 
 3. [Functional Requirements](#functionalrequirements)
 
@@ -36,6 +34,9 @@ Team 11
 
 
 # 1. Introduction <a name="introduction"></a>
+
+## Description<a name="description"></a>
+
 TurnBasedStrategy is a 2D game being developed in the Unity Game Engine using C#. The goal is to create a turn-based strategy game similar to the Game Boy Advanced game [Advanced Wars](https://www.youtube.com/watch?v=sMhkcNi-pXI).
 
 The game will allow two players to play against each other. Each player starts with 3 buildings and 2 units. Whenever a player has their turn, they are allowed to move their units and have their units attack enemy units. All units have limited movement range and can only attack once in a turn. Players can take over buildings by occupying them for 3 turns in a row. When a player takes over a building, their income per turn will increase. Players can use their income to purchase new units at their home base to deploy on the battlefield. A player wins when they have taken over all of the enemy's buildings OR if they have the highest score by turn 200. Highest score will be calculated by combining number of units, number of buildings, and amount of currency that a player has on turn 200.
@@ -49,27 +50,26 @@ The game will allow two players to play against each other. Each player starts w
 
 * **Assets**: Visual mediums, usually artwork, used to represent various objects in the game.
 
-* **Frame**: An individual image, usually used for animation
+* **Frame**: An individual image, usually used for animation.
 
 * **Animation**: A series of frames played to visually represent actions, for example, walking.
 
 ### Gameplay Terminology <a name="gamedevelopmentterminology "></a>
-* **Unit**: A unit is a game object that interacts with other units and the environment
+* **Unit**: A unit is a game object that interacts with other units and the environment.
 
-* **Tank**: A specific type of unit
+* **Tank**: A specific type of unit.
 
-* **Soldier**: A specific type of unit
+* **Soldier**: A specific type of unit.
 
-* **Jet**: A specific type of unit
+* **Jet**: A specific type of unit.
 
-* **Building**: A game object in the environment that interacts with units, 
+* **Building**: A game object in the environment that interacts with units.
 
-* **Money**: In-game currency used to purchase units
+* **Money**: In-game currency used to purchase units.
 
-* **Turn**: A period of time reserved for each player to conduct their respective actions
+* **Turn**: A period of time reserved for each player to conduct their respective actions.
 
-## Purpose<a name="purpose"></a>
-The purpose of the game is to provide a turn-based tactical game between two players on a single device.
+* **Win Condition**: A condition that determines who is the winner based on certain criteria.
 
 # 2. System Description <a name="systemdescription"></a>
 This section will describe the system that must be implemented
