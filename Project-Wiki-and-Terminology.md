@@ -91,25 +91,25 @@ The game is dependent hardware that runs an operating system.
 
 ## 3. Functional Requirements<a name="functionalrequirements"></a>
 
-## 3.0 FR0<a name="fr0"></a>
+### 3.0 FR0<a name="fr0"></a>
 TITLE: Download<br>
 DESC: User must be able to download software through a website. This will likely happen using itch.io.<br>
 RAT: in order to download program to use it.<br>
 DEP: none<br>
 
-## 3.1 FR1<a name="fr1"></a>
+### 3.1 FR1<a name="fr1"></a>
 TITLE: Main Menu<br>
 DESC: When the user first runs the downloaded program, the program will load a main menu scene. This scene will consist of a "Play" button that can be pressed by the user.<br>
 RAT: in order to begin a map load process<br>
 DEP: Download<br>
 
-## 3.2 FR2<a name="fr2"></a>
+### 3.2 FR2<a name="fr2"></a>
 TITLE: Load Map<br>
 DESC: Upon clicking the "Play" button on the main menu, the program should begin loading a normal game scene. A normal game scene will consist of a tiled map. Each tile will have a sprite. Some tiles will have buildings on them. Both players will start with several units and 3 buildings. A map selection feature may be implemented later.<br>
 RAT: in order to start the game<br>
 DEP: Main Menu<br>
 
-## 3.3 FR3<a name="fr3"></a>
+### 3.3 FR3<a name="fr3"></a>
 TITLE: Game Loop<br>
 DESC: The core loop of the gameplay is as follows:
 
@@ -129,127 +129,127 @@ This process loops until the win condition is met, which will be discussed in an
 RAT: in order to create a looping game state<br>
 DEP: Load Map<br>
 
-## 3.4 FR4<a name="fr4"></a>
+### 3.4 FR4<a name="fr4"></a>
 TITLE: Select Unit<br>
 DESC: User can click on units in their army. They can only click on units that can still move to an adjacent tile or who haven't attacked yet in the current turn.<br>
 RAT: in order to move units and attack enemies<br>
 DEP: Game Loop<br>
 
-## 3.5 FR5<a name="fr5"></a>
+### 3.5 FR5<a name="fr5"></a>
 TITLE: Building<br>
 DESC: User can place units onto buildings in order to capture them. Buildings will give the user more gold per turn.<br>
 RAT: In order to generate more gold.<br>
 DEP: Player<br>
 
-## 3.6 FR6<a name="fr6"></a>
+### 3.6 FR6<a name="fr6"></a>
 TITLE: Unit Generation<br>
 DESC: User can select buildings in their possession and the user interface bar will display constructible units. The user can only do this if there are no units occupying the building tile. The user interface bar will gray out any units that are not affordable. User currency will be decremented after creating the unit. The newly generated unit will not be able to move on the current turn. <br>
 RAT: In order to generate units from buildings<br>
 DEP:Game Loop<br>
 
-## 3.7 FR7<a name="fr7"></a>
+### 3.7 FR7<a name="fr7"></a>
 TITLE: Economy Refresh<br>
 DESC: A system that takes into account the amount of buildings a player has and updates their current money reserve in order for them to buy troops. <br>
 RAT: In order to allow player to continuously purchase troops <br>
 DEP:End Turn<br>
 
-## 3.8 FR8<a name="fr8"></a>
+### 3.8 FR8<a name="fr8"></a>
 TITLE: Unit Refresh<br>
 DESC: A function that changes for the values of each players unit at the beginning of each turn. <br>
 RAT: In order to allow the player to make moves during their turn.<br>
 DEP:End Turn<br>
 
-## 3.9 FR9<a name="fr9"></a>
+### 3.9 FR9<a name="fr9"></a>
 TITLE: Unit Lock<br>
 DESC:This locks the opposing teams units from being clicked on. <br>
 RAT: To prevent unintended movements of enemy units<br>
 DEP:: None<br>
 
-## 3.10 FR10<a name="fr10"></a>
+### 3.10 FR10<a name="fr10"></a>
 TITLE: Building Capture<br>
 DESC: A function that takes into account whether or not the buildings on the map have been captured. <br>
 RAT: This is to keep track of economy bonuses and domination victory counters<br>
 DEP:Attack Sequence<br>
 
-## 3.11 FR11<a name="fr11"></a>
+### 3.11 FR11<a name="fr11"></a>
 TITLE: User Input<br>
 DESC: Tracks what the user is doing and allows them to work within the User interface. <br>
 RAT: The user needs to be able to interact with the game.<br>
 DEP:None<br>
 
-## 3.13 FR13<a name="fr13"></a>
+### 3.13 FR13<a name="fr13"></a>
 TITLE: Tile Click<br>
 DESC: Part of the User Interface allowing the user to start moving units. <br>
 RAT:The user is going to need to interact with the map.<br>
 DEP: User Input<br>
 
-## 3.14 FR14<a name="fr14"></a>
+### 3.14 FR14<a name="fr14"></a>
 TITLE: Attack Sequence<br>
 DESC: A set of calculations that determine the battle outcome.  <br>
 RAT: This is done so the user can destroy enemy units<br>
 DEP: Tile Click<br>
 
-## 3.15 FR15<a name="fr15"></a>
+### 3.15 FR15<a name="fr15"></a>
 TITLE: Move Sequence<br>
 DESC: The user will click the open tiles and the unit will move to after a tile check is completed and the new tile is open the unit can take the new position. <br>
 RAT: The user will be able to move his units around the map.<br>
 DEP:Unit Select / Tile Click <br>
 
-## 3.16 FR16<a name="fr16"></a>
+### 3.16 FR16<a name="fr16"></a>
 TITLE: Blocked Sequence<br>
 DESC: This will prevent the user from moving onto an unmovable tile or onto friendly units already occupied space. <br>
 RAT: This will prevent units from moving onto friendly units because unit stacking is not a part of this game.<br>
 DEP: Unit Select / Tile Click<br>
 
-## 3.17 FR17<a name="fr17"></a>
+### 3.17 FR17<a name="fr17"></a>
 TITLE: Unit Build Menu<br>
 DESC: A menu that is interactive that allows for the user to access units for him to build <br>
 RAT: This will allow units to add units to the map<br>
 DEP: Purchasable units.<br>
 
-## 3.18 FR18<a name="fr18"></a>
+### 3.18 FR18<a name="fr18"></a>
 TITLE: Purchasable units<br>
 DESC: A function that runs determining whether or not units in the users list can be purchased and placed on the board. <br>
 RAT: This will allow for the unit menu to be updated and display units that can be used and not cause confusion.<br>
 DEP: Economy update<br>
 
-## 3.19 FR19<a name="fr19"></a>
+### 3.19 FR19<a name="fr19"></a>
 TITLE: Select Spawn Tiles<br>
 DESC: Once a unit is selected the tiles on the map will become a different color displaying which tiles are available for spawning depending on the nearby buildings. <br>
 RAT: This will make it easy for the user to determine where to place units<br>
 DEP: Unit Build Unit<br>
 
-## 3.20 FR20<a name="fr20"></a>
+### 3.20 FR20<a name="fr20"></a>
 TITLE: Spawn Unit<br>
 DESC: Once the tile is clicked the unit will appear on the selected tile.  <br>
 RAT: This allows for the user to have more units on the battlefield. <br>
 DEP: Select Spawn Tiles. <br>
 
-## 3.21 FR21<a name="fr21"></a>
+### 3.21 FR21<a name="fr21"></a>
 TITLE: Check Turn Counter <br>
 DESC: The turn counter will constantly track and display which turn the users are on and allow for a Time Victory to be achieved <br>
 RAT: This is to let the players know which turn they are on and allow for a time victory to take place. <br>
 DEP: End Turn. <br>
 
-## 3.22 FR22<a name="fr22"></a>
+### 3.22 FR22<a name="fr22"></a>
 TITLE: Check Domination Victory<br>
 DESC:This will check to see if the enemy HQ has been destroyed <br>
 RAT: This is a victory condition that will cause the game to end.<br>
 DEP: End Turn<br>
 
-## 3.23 FR23<a name="fr23"></a>
+### 3.23 FR23<a name="fr23"></a>
 TITLE: Win Sequence<br>
 DESC:The menu that will display the winner. <br>
 RAT: This will allow a clear winner to be shown and let the end of the game to be completed<br>
 DEP: Economy update<br>
 
-## 3.24 FR24<a name="fr24"></a>
+### 3.24 FR24<a name="fr24"></a>
 TITLE: Return to Main Menu<br>
 DESC: A button that will take users from the win menu to the main menu and allow the process to begin again.  <br>
 RAT: This will prevent the game from dropping into an unending state <br>
 DEP: Win Sequence<br>
 
-## 3.25 FR25<a name="fr25"></a>
+### 3.25 FR25<a name="fr25"></a>
 TITLE: End Turn <br>
 DESC: A button that triggers the end of a players turn and allows the next player to become in control, this will also be the trigger for many other functions within the game. <br>
 RAT: This is the flag that will be set that allows the game to continue moving<br>
