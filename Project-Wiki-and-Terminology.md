@@ -73,10 +73,23 @@ The game will allow two players to play against each other. Each player starts w
 # 2. System Description <a name="systemdescription"></a>
 This section will describe the system that must be implemented
 
-## 2.1 Product Perspective <a name="productperspective"></a>
+### 2.1 Product Perspective <a name="productperspective"></a>
 This game will not need to communicate with any external systems by default. Future additions might require communicating with a server for multiplayer across different machines.
 
-# 3. Functional Requirements<a name="functionalrequirements"></a>
+### 2.2 Product Functions<a name="productfunctions"></a>
+The user will be able to play a game with another user.
+
+### 2.3 Product Constraints<a name="productconstraints"></a>
+The main constraint is having access to an operation system, like Windows for example.
+
+### 2.4 User Characteristics<a name="usercharacteristics"></a>
+The main characteristic will be the user interacting with the game's environment for their actions, such as selecting, moving, and attacking units.
+
+
+### 2.5 Dependencies<a name="depandencies"></a>
+The game is dependent hardware that runs an operating system.
+
+## 3. Functional Requirements<a name="functionalrequirements"></a>
 
 ## 3.0 FR0<a name="fr0"></a>
 TITLE: Download<br>
