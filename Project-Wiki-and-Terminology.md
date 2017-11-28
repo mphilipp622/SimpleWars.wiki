@@ -275,3 +275,4 @@ A diagram platform used to help create our UML charts.
 A collaboration platform by Google used to share game development ideas.
 
 ### Audacity <a name="audacity"></a>
+A platform used for creating and editing audio files, used for our game sound effects and soundtrack.
