@@ -255,6 +255,18 @@ DESC: A button that triggers the end of a players turn and allows the next playe
 RAT: This is the flag that will be set that allows the game to continue moving<br>
 DEP: User Input<br>
 
+### 3.26 FR26<a name="fr26"></a>
+TITLE: Background Music <br>
+DESC: Music starts playing when you start the game. Music changes after a set amount of turn played. <br>
+RAT: In order to enjoy the game.<br>
+DEP: User Input<br>
+
+### 3.27 FR27<a name="fr27"></a>
+TITLE: Sound Effects<br>
+DESC: When a unit moves onto a different tile, an appropriate sound shall be played. When a unit attacks another unit, an appropriate sound effect will be played. <br>
+RAT: In order to give auditory cues.<br>
+DEP: User Input<br>
+
 # 4. Tools and Libraries<a name="toolsandlibraries"></a>
 ### Unity <a name="unity"></a>
 Unity is a game development platform widely used in game development for 2D, 3D, VR, and AR games and applications. Programming languages include Javascript and C#
